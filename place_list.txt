@@ -1,0 +1,607 @@
+Abandoned Ailing Village
+Abandoned Cave
+Abandoned Church
+Abandoned Coffin
+Abductor Virgin
+Abyssal Woods
+Academy Crystal Cave
+Academy Gate Town
+Academy of Raya Lucaria
+Across the Roots
+Aeonia Swamp Shore
+Agheel Lake
+Agheel Lake North
+Agheel Lake South
+Ailing Village
+Ailing Village Outskirts
+Ainsel River
+Ainsel River Downstream
+Ainsel River Main
+Ainsel River Sluice Gate
+Ainsel River Well
+Ainsel River Well Depths
+Albinauric Rise
+Albinauric's Shack
+Altar South
+Altus Highway Junction
+Altus Plateau
+Altus Tunnel
+Altus, Bear Woods
+Ancestral Woods
+Ancient Ruins Base
+Ancient Ruins of Rauh
+Ancient Ruins, Grand Stairway
+Ancient Ruins, Under-Stair
+Ancient Snow Valley Ruins
+Ancient Valley Ruins
+Apostate Derelict
+Aqueduct-Facing Cliffs
+Artist's Shack
+Astel, Naturalborn of the Void
+Astray from Caelid Highway North
+Audience Pathway
+Auriza Hero's Grave
+Auriza Side Tomb
+Avenue Balcony
+Behind Caria Manor
+Behind the Castle
+Behind the Fort of Reprimand
+Bellum Church
+Bellum Highway
+Below the Well
+Belurat Gaol
+Belurat, Tower Settlement
+Beside the Crater-Pocked Glade
+Beside the Great Bridge
+Beside the Rampart Gaol
+Bestial Sanctum
+Black Knife Catacombs
+Boilprawn Shack
+Bonny Gaol
+Bonny Village
+Bower of Bounty
+Bridge Leading to the Village
+Bridge of Iniquity
+Bridge of Sacrifice
+Caelem Ruins
+Caelid
+Caelid Catacombs
+Caelid Highway South
+Caelid Minor Erdtree
+Caelid Waypoint Ruins
+Callu Baptismal Church
+Capital Outskirts
+Capital Rampart
+Caria Manor
+Carian Study Hall
+Castellan's Hall
+Castle Ensis
+Castle Ensis Checkpoint
+Castle Front
+Castle Morne
+Castle Morne Lift
+Castle Morne Rampart
+Castle Sol
+Castle Sol Main Gate
+Castle Sol Rooftop
+Castle Watering Hole
+Castle-Lord's Chamber
+Castleward Tunnel
+Cathedral of Dragon Communion
+Cathedral of Manus Celes
+Cathedral of Manus Metyr
+Cathedral of the Forsaken
+Cave of Knowledge
+Cave of the Forlorn
+Cerulean Coast
+Cerulean Coast Cross
+Cerulean Coast West
+Chair-Crypt of Sellia
+Chamber Outside the Plaza
+Chapel of Anticipation
+Charo's Hidden Grave
+Chelona's Rise
+Church District Entrance
+Church District Highroad
+Church of Benediction
+Church of Consolation
+Church of Dragon Communion
+Church of Elleh
+Church of Inhibition
+Church of Irith
+Church of Pilgrimage
+Church of Repose
+Church of the Bud
+Church of the Bud, Main Entrance
+Church of the Crusade
+Church of the Cuckoo
+Church of the Eclipse
+Church of the Plague
+Church of Vows
+Church Ruins
+Cleansing Chamber Anteroom
+Cliffbottom Catacombs
+Cliffroad Terminus
+Coastal Cave
+Cocoon of the Empyrean
+Consecrated Snowfield
+Consecrated Snowfield Catacombs
+Converted Fringe Tower
+Converted Tower
+Corpse-Stench Shack
+Craftsman's Shack
+Crumbling Beast Grave
+Crumbling Beast Grave Depths
+Crumbling Farum Azula
+Crystalline Woods
+Cuckoo's Evergaol
+Dark Chamber Entrance
+Darklight Catacombs
+Darklight Catacombs, Lower Level
+Darkroad Sanctuary
+Deathtouched Catacombs
+Debate Parlor
+Deep Ainsel Well
+Deep Siofra Well
+Deeproot Depths
+Demi-Human Forest Ruins
+Demi-Human Valley
+Discussion Chamber
+Divided Falls
+Divine Bridge
+Divine Gate Front Staircase
+Divine Tower of Caelid
+Divine Tower of Caelid: Basement
+Divine Tower of Caelid: Center
+Divine Tower of East Altus
+Divine Tower of East Altus: Gate
+Divine Tower of Limgrave
+Divine Tower of Liurnia
+Divine Tower of West Altus
+Divine Tower of West Altus: Gate
+DLC dummy
+Dominula Checkpoint
+Dominula, Windmill Village
+Dragon Temple
+Dragon Temple Altar
+Dragon Temple Lift
+Dragon Temple Rooftop
+Dragon Temple Transept
+Dragon's Pit
+Dragon's Pit Terminus
+Dragon-Burnt Ruins
+Dragonbarrow Cave
+Dragonbarrow Fork
+Dragonbarrow Minor Erdtree
+Dragonbarrow West
+Dragonkin Soldier of Nokstella
+Dragonlord Placidusax
+Drainage Channel
+Drake Graveyard
+Dynasty Mausoleum Entrance
+Dynasty Mausoleum Midpoint
+Earthbore Cave
+East Capital Rampart
+East Gate Bridge Trestle
+East Raya Lucaria Gate
+East Windmill Pasture
+Eastern Liurnia Lake Shore
+Eastern Nameless Mausoleum
+Eastern Tableland
+Elden Throne
+Elder's Hovel
+Ellac Greatbridge
+Ellac River Cave
+Ellac River Downstream
+Elphael Inner Wall
+Elphael, Brace of the Haligtree
+Enir-Ilim
+Enir-Ilim: Outer Wall
+Ensis Moongazing Grounds
+Erdtree Sanctuary
+Erdtree-Gazing Hill
+Fallen Ruins of the Lake
+Farum Greatbridge
+Finger Birthing Grounds
+Finger Ruins of Dheo
+Finger Ruins of Miyr
+Finger Ruins of Rhia
+Finger-Weaver's Hovel
+Fingerstone Hill
+Fire Giant
+First Church of Marika
+First Mt. Gelmir Campsite
+First Rise
+Fissure Cross
+Fissure Depths
+Fissure Waypoint
+Flame Peak
+Fog Rift Catacombs
+Fog Rift Fort
+Folly on the Lake
+Foot of the Forge
+Foot of the Four Belfries
+Foot of the Jagged Peak
+Forbidden Lands
+Forest Lookout Tower
+Forest-Spanning Greatbridge
+Forge of the Giants
+Forlorn Hound Evergaol
+Forsaken Depths
+Forsaken Graveyard
+Forsaken Ruins
+Fort Faroth
+Fort Gael
+Fort Gael North
+Fort Haight
+Fort Haight West
+Fort Laiedd
+Fort Laiedd South
+Fort of Reprimand
+Fortified Manor, First Floor
+Fourth Church of Marika
+Fractured Marika
+Freezing Lake
+Freezing River
+Frenzied Flame Proscription
+Frenzied Flame Village
+Frenzied Flame Village Outskirts
+Frenzy-Flaming Tower
+Fringefolk Hero's Grave
+Gael Tunnel
+Gaol Cave
+Garden Beyond the Bridge
+Garden of Deep Purple
+Gate of Divinity
+Gate Town Bridge
+Gate Town North
+Gatefront
+Gatefront Ruins
+Gateside Chamber
+Gelmir Hero's Grave
+Giant-Conquering Hero's Grave
+Giants' Gravepost
+Giants' Mountaintop Catacombs
+Godrick the Grafted
+Golden Lineage Evergaol
+Gowry's Shack
+Grand Altar of Dragon Communion
+Grand Cloister
+Grand Lift of Dectus
+Grand Lift of Rold
+Gravesite Plain
+Great Waterfall Basin
+Great Waterfall Crest
+Greatbridge, North
+Greyoll's Dragonbarrow
+Groveside Cave
+Guardians' Garrison
+Guest Hall
+Haligtree Canopy
+Haligtree Promenade
+Haligtree Roots
+Haligtree Town
+Haligtree Town Plaza
+Hallowhorn Grounds
+Heart of Aeonia
+Heretical Rise
+Hermit Merchant's Shack
+Hermit Village
+Hermit Village Cliff Road
+Hermit's Shack
+Hidden Grave North
+Hidden Grave South
+Hidden Path to the Haligtree
+Highroad Cave
+Highroad Cross
+Highway Lookout Tower
+Hinterland
+Hinterland Bridge
+Impaler's Catacombs
+Impassable Greatbridge
+Inner Aeonia
+Inner Consecrated Snowfield
+Isolated Divine Tower
+Isolated Merchant's Shack
+Jagged Peak
+Jagged Peak Cavern
+Jagged Peak Mountainside
+Jagged Peak Summit
+Jarburg
+Kingsrealm Ruins
+Lake Minor Erdtree
+Lake North of the Greatbridge
+Lake of Rot
+Lake of Rot Shoreside
+Lake-Facing Cliffs
+Lakeside Crystal Cave
+Lamenter's Gaol
+Laskyar Ruins
+Lenne's Rise
+Leyndell Catacombs
+Leyndell, Ashen Capital
+Leyndell, Capital of Ash
+Leyndell, Royal Capital
+Liftside Chamber
+Limgrave
+Limgrave Tower Bridge
+Limgrave Tunnels
+Liurnia
+Liurnia Highway North
+Liurnia Highway South
+Liurnia Lake Shore
+Liurnia of the Lakes
+Liurnia Tower Bridge
+Lord Contender's Evergaol
+Lower Capital Church
+Lunar Estate Ruins
+Lux Ruins
+Magma Wyrm
+Main Academy Gate
+Main Caria Manor Gate
+Main Gate Cross
+Main Gate Plaza
+Malefactor's Evergaol
+Malenia, Goddess of Rot
+Maliketh, the Black Blade
+Manor Lower Level
+Manor Upper Level
+Manse Hall
+Margit, the Fell Omen
+Mausoleum Compound
+Messmer's Dark Chamber
+Midra's Library
+Midra's Manse
+Mimic Tear
+Minor Erdtree
+Minor Erdtree Catacombs
+Minor Erdtree Church
+Miquella's Cross
+Miquella's Haligtree
+Mirage Rise
+Mistwood
+Mistwood Outskirts
+Mistwood Ruins
+Miyr Hanging Bell
+Mohgwyn Dynasty Mausoleum
+Mohgwyn Palace
+Moonfolk Ruins
+Moonlight Altar
+Moorth Highway
+Moorth Highway, South
+Moorth Ruins
+Morne Moangrave
+Morne Tunnel
+Mountaintop Minor Erdtree
+Mountaintops of the Giants
+Mt. Gelmir
+Murkwater Catacombs
+Murkwater Cave
+Murkwater Coast
+Night's Sacred Ground
+Ninth Mt. Gelmir Campsite
+Nokron, Eternal City
+Nokstella Waterfall Basin
+Nokstella, Eternal City
+Northern Liurnia Lake Shore
+Northern Nameless Mausoleum
+Old Altus Tunnel
+Ordina, Liturgical Town
+Oridys's Rise
+Outer Wall Battleground
+Outer Wall East
+Outer Wall Minor Erdtree
+Outer Wall Phantom Tree
+Palace Approach Ledge-Road
+Peninsula Minor Erdtree
+Perfumer's Grotto
+Perfumer's Ruins
+Pillar Path Cross
+Pillar Path Waypoint
+Prayer Room
+Primeval Sorcerer Azur
+Prince of Death's Throne
+Prison Town Church
+Prospect Town
+Purified Ruins
+Queen's Bedchamber
+Rabbath's Rise
+Rampart Tower
+Rampartside Path
+Ranni's Chamber
+Ranni's Rise
+Rauh Ancient Ruins, East
+Rauh Ancient Ruins, West
+Rauh Base
+Rauh Base, Bear Woods
+Ravine North
+Ravine-Veiled Village
+Raya Lucaria Crystal Tunnel
+Raya Lucaria Grand Library
+Realm of Shadow
+Rear Gael Tunnel Entrance
+Recluses' River Downstream
+Recluses' River Upstream
+Redmane Castle
+Redmane Castle Plaza
+Renna's Rise
+Rest of the Dread Dragon
+Revenger's Shack
+Ringleader's Evergaol
+Rivermouth Cave
+Road of Iniquity
+Road of Iniquity Side Path
+Road to the Manor
+Road's End Catacombs
+Root-Facing Cliffs
+Rose Church
+Rotview Balcony
+Roundtable Hold
+Royal Grave Evergaol
+Royal Moongazing Grounds
+Ruin-Strewn Precipice
+Ruin-Strewn Precipice Overlook
+Ruined Forge Lava Intake
+Ruined Forge of Starfall Past
+Ruined Labyrinth
+Ruins of Unte
+Run-Down Traveler's Rest
+Rykard, Lord of Blasphemy
+Sage's Cave
+Sainted Hero's Grave
+Saintsbridge
+Scadu Altus
+Scadu Altus, West
+Scadutree Base
+Scadutree Chalice
+Scaduview
+Scaduview Cross
+Scenic Isle
+Schoolhouse Classroom
+Scorched Ruins
+Scorpion River Catacombs
+Sealed Tunnel
+Seaside Ruins
+Secluded Cell
+Second Church of Marika
+Second Floor Chamber
+Seethewater Cave
+Seethewater River
+Seethewater Terminus
+Sellia Backstreets
+Sellia Crystal Tunnel
+Sellia Evergaol
+Sellia Gateway
+Sellia Hideaway
+Sellia Under-Stair
+Sellia, Town of Sorcery
+Seluvis's Rise
+Sending Gate
+Shack of the Lofty
+Shack of the Rotting
+Shaded Castle Inner Gate
+Shaded Castle Ramparts
+Shadow Keep
+Shadow Keep Main Gate
+Shadow Keep, Back Gate
+Shadow Keep, Church District
+Shaman Village
+Siofra Aqueduct
+Siofra River
+Siofra River Bank
+Siofra River Well
+Siofra River Well Depths
+Slumbering Wolf's Shack
+Small Private Altar
+Smoldering Church
+Smoldering Wall
+Snow Valley Ruins Overlook
+Snowfield Minor Erdtree
+Sorcerer's Isle
+South of the Lookout Tower
+South Raya Lucaria Gate
+Southern Aeonia Swamp Bank
+Southern Nameless Mausoleum
+Specimen Storehouse
+Spiral Rise
+Spiritcaller Cave
+Spiritcaller's Cave
+St. Trina's Hideaway
+Stagefront
+Stargazers' Ruins
+Starscourge Radahn
+Stillwater Cave
+Stone Coffin Fissure
+Stone Platform
+Storehouse, Back Section
+Storehouse, First Floor
+Storehouse, Fourth Floor
+Storehouse, Loft
+Storehouse, Seventh Floor
+Stormcaller Church
+Stormfoot Catacombs
+Stormgate
+Stormhill
+Stormhill Evergaol
+Stormhill Shack
+Stormveil Castle
+Stormveil Cliffside
+Stormveil Main Gate
+Stranded Graveyard
+Street of Sages Ruins
+Study Hall Entrance
+Subterranean Inquisition Chamber
+Subterranean Shunning-Grounds
+Summonwater Village
+Summonwater Village Outskirts
+Sunken Chapel
+Suppressing Pillar
+Swamp Lookout Tower
+Swamp of Aeonia
+Table of Lost Grace
+Taylew's Ruined Forge
+Tempest-Facing Balcony
+Temple of Eiglay
+Temple Quarter
+Temple Town Ruins
+Tenebrae Demesne
+Testu's Rise
+The First Step
+The Fissure
+The Four Belfries
+The Nameless Eternal City
+The Ravine
+The Shaded Castle
+Theatre of the Divine Beast
+Third Church of Marika
+Three Sisters
+Three-Path Cross
+Tombsward
+Tombsward Catacombs
+Tombsward Cave
+Tombsward Ruins
+Tower of Return
+Tree-Worship Passage
+Tree-Worship Sanctum
+Uhl Palace Ruins
+Uld Minor Erdtree
+Uld Palace Ruins
+Underground Roadside
+Unsightly Catacombs
+Viaduct Minor Tower
+Village of Flies
+Village of the Albinaurics
+Village Windmill Pasture
+Volcano Cave
+Volcano Manor
+Volcano Manor Request: Istvan
+Volcano Manor Request: Juno Hoslow
+Volcano Manor Request: Rileigh
+Volcano Manor Request: Tragoth
+Volcano Manor Request: Vargram
+Wailing Dunes
+Wailing Dunes South
+War-Dead Catacombs
+Warmaster's Shack
+Waypoint Ruins
+Waypoint Ruins Cellar
+Weeping Evergaol
+Weeping Peninsula
+West Capital Rampart
+West Rampart
+West Windmill Pasture
+Western Nameless Mausoleum
+Whipping Hut
+Whiteridge Road
+Windmill Heights
+Windmill Village
+Witchbane Ruins
+Woodfolk Ruins
+Woodland Trail
+Worshippers' Woods
+Writheblood Ruins
+Wyndham Catacombs
+Wyndham Ruins
+Yelough Anix Ruins
+Yelough Anix Tunnel
+Zamor Ruins
