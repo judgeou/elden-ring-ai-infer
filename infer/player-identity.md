@@ -1,4 +1,4 @@
-# 推理：玩家的身份究竟是谁？
+﻿# 推理：玩家的身份究竟是谁？
 
 ## 结论
 
@@ -239,3 +239,4 @@ DLC 中的这个 NPC 更加精确：辨识的**位置在眼睛**。"I can see it
 | 100030010 | This light once shone in the eyes of your Tarnished brethren. | 金光从褪色者眼中发出 |
 | 325002010 | You can see it then, I take it? The guidance of grace. | NPC 通过"能否看到光"来确认褪色者身份 |
 | 20210100 | Graceless Tarnished. | 失去赐福之光是肉眼可见的状态 |
+
