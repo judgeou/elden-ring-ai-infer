@@ -23,9 +23,8 @@ except (AttributeError, OSError):
     pass
 
 BASE = Path(r"C:\Users\judge\projects\elden ring")
-MAIN = BASE / "MainGame"
-DLC = BASE / r"DLC_Shadow of the Erdtree"
-CN = BASE / r"GameTextCN\GR\data\INTERROOT_win64\msg\zhoCN"
+EN_DIR = BASE / "GameTextEN"
+CN_DIR = BASE / "GameTextCN"
 INDEX_DIR = BASE / "index"
 INDEX_FILE = INDEX_DIR / "elden_text_index.json"
 
@@ -49,12 +48,11 @@ def file_hash(filepath):
 def build_index(force=False):
     """构建完整索引（英文 + 中文）"""
     all_files = []  # (path, lang)
-    for root in [MAIN, DLC]:
-        if root.exists():
-            for f in sorted(root.glob("*.fmg.xml")):
-                all_files.append((f, "en"))
-    if CN.exists():
-        for f in sorted(CN.glob("*.fmg.xml")):
+    if EN_DIR.exists():
+        for f in sorted(EN_DIR.glob("*.fmg.xml")):
+            all_files.append((f, "en"))
+    if CN_DIR.exists():
+        for f in sorted(CN_DIR.glob("*.fmg.xml")):
             all_files.append((f, "zh"))
 
     # 检查是否需要更新
@@ -72,7 +70,7 @@ def build_index(force=False):
         "_meta": {
             "total_entries": 0,
             "total_files": len(all_files),
-            "sources": {"MainGame": str(MAIN), "DLC": str(DLC), "GameTextCN": str(CN)},
+            "sources": {"GameTextEN": str(EN_DIR), "GameTextCN": str(CN_DIR)},
         },
         "_file_hashes": {},
         "_files": {},       # filename -> {source, category, lang, entry_count}
@@ -87,7 +85,7 @@ def build_index(force=False):
         entries = parse_fmg(f)
 
         index["_file_hashes"][str(f)] = file_hash(f)
-        index["_files"][f.name] = {
+        index["_files"][f"{lang}:{f.name}"] = {
             "source": source,
             "category": cat,
             "lang": lang,
@@ -143,15 +141,11 @@ CATEGORIES = {
 
 
 def classify_source(filepath, lang):
-    """Determine source (MainGame/DLC) from filepath and language"""
+    """Determine source (MainGame/DLC) from filename suffix"""
     fname = Path(filepath).name
-    dlc = '_dlc01' in fname or '_dlc02' in fname
-    if dlc:
+    if '_dlc01' in fname or '_dlc02' in fname:
         return "DLC"
-    # For Chinese files without _dlc suffix, check parent directory context
-    if lang == "zh":
-        return "MainGame"
-    return "DLC" if "DLC" in str(filepath) else "MainGame"
+    return "MainGame"
 
 
 def classify_file(filename):

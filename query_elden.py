@@ -12,6 +12,9 @@
   python query_elden.py context <keyword> [--zh] [--radius 3]
   python query_elden.py stats
   python query_elden.py ls [--zh]
+
+文本数据目录: GameTextEN/ (英文) + GameTextCN/ (简中)
+索引文件: index/elden_text_index.json (首次使用前运行 python build_elden_index.py)
 """
 
 import json
@@ -47,7 +50,8 @@ def search(idx, keyword, lang="en", source=None, cat=None, max_results=80):
             if source and entry["source"] != source:
                 continue
             if cat:
-                finfo = idx["_files"].get(entry["file"], {})
+                fkey = f"{entry.get('lang', 'en')}:{entry['file']}"
+                finfo = idx["_files"].get(fkey, {})
                 if finfo.get("category") != cat:
                     continue
             if kw in entry["text"].lower():
@@ -84,7 +88,9 @@ def search_info(idx, item_name, lang="en"):
     for fname, finfo in idx["_files"].items():
         if finfo.get("lang", "en") != lang:
             continue
-        fn = fname.replace('.fmg.xml', '')
+        # Strip lang: prefix from key to get real filename
+        real_fname = fname.split(':', 1)[1] if ':' in fname else fname
+        fn = real_fname.replace('.fmg.xml', '')
         file_lookup[fn] = fname
 
     related = []
@@ -96,13 +102,14 @@ def search_info(idx, item_name, lang="en"):
             for lookup_fn, real_fn in file_lookup.items():
                 dlc_clean = re.sub(r'_dlc0[12]$', '', lookup_fn)
                 if dlc_clean.startswith(pattern):
-                    all_entries = search_by_id(idx, tid, lang=lang, file=real_fn)
+                    bare_fn = real_fn.split(':', 1)[1] if ':' in real_fn else real_fn
+                    all_entries = search_by_id(idx, tid, lang=lang, file=bare_fn)
                     for entry in all_entries:
                         related.append({
                             "id": tid,
                             "name": nm['text'],
                             "type": suffix,
-                            "file": real_fn,
+                            "file": bare_fn,
                             "source": entry['source'],
                             "text": entry['text'],
                         })
@@ -118,14 +125,16 @@ def search_dialogue(idx, keyword, lang="en"):
             continue
         if finfo['category'] != 'dialogue':
             continue
+        # Strip lang: prefix for _by_source_cat lookup
+        real_fname = fname.split(':', 1)[1] if ':' in fname else fname
         group_key = f"{finfo['source']}/{finfo['category']}/{lang}"
-        entries = idx["_by_source_cat"].get(group_key, {}).get(fname, {})
+        entries = idx["_by_source_cat"].get(group_key, {}).get(real_fname, {})
         for tid, text in entries.items():
             if kw in text.lower():
                 results.append({
                     "id": tid,
                     "source": finfo['source'],
-                    "file": fname,
+                    "file": real_fname,
                     "text": text,
                 })
     return results
@@ -140,8 +149,10 @@ def context_search(idx, keyword, lang="en", radius=3):
             continue
         if finfo['category'] != 'dialogue':
             continue
+        # Strip lang: prefix for _by_source_cat lookup
+        real_fname = fname.split(':', 1)[1] if ':' in fname else fname
         group_key = f"{finfo['source']}/{finfo['category']}/{lang}"
-        entries = idx["_by_source_cat"].get(group_key, {}).get(fname, {})
+        entries = idx["_by_source_cat"].get(group_key, {}).get(real_fname, {})
         sorted_entries = sorted(entries.items(), key=lambda x: int(x[0]))
         for i, (tid, text) in enumerate(sorted_entries):
             if kw in text.lower():
@@ -153,7 +164,7 @@ def context_search(idx, keyword, lang="en", radius=3):
                     ctx.append({"id": ctx_tid, "text": ctx_text, "is_match": ctx_tid == tid})
                 results.append({
                     "source": finfo['source'],
-                    "file": fname,
+                    "file": real_fname,
                     "context": ctx,
                 })
     return results
@@ -166,10 +177,12 @@ def list_file_content(idx, file_pattern, lang="en"):
             finfo = idx["_files"][fname]
             if finfo.get("lang", "en") != lang:
                 continue
+            # Strip lang: prefix for _by_source_cat lookup
+            real_fname = fname.split(':', 1)[1] if ':' in fname else fname
             group_key = f"{finfo['source']}/{finfo['category']}/{lang}"
-            entries = idx["_by_source_cat"].get(group_key, {}).get(fname, {})
+            entries = idx["_by_source_cat"].get(group_key, {}).get(real_fname, {})
             return {
-                "file": fname,
+                "file": real_fname,
                 "source": finfo['source'],
                 "category": finfo['category'],
                 "count": len(entries),
@@ -278,7 +291,8 @@ def main():
                 if entry.get("lang", "en") != lang:
                     continue
                 if cat_filter:
-                    finfo = idx["_files"].get(entry["file"], {})
+                    fkey = f"{entry.get('lang', 'en')}:{entry['file']}"
+                    finfo = idx["_files"].get(fkey, {})
                     if finfo.get("category") != cat_filter:
                         continue
                 if rgx.search(entry["text"]):
@@ -309,7 +323,8 @@ def main():
         if source_filter:
             files = [(n, i) for n, i in files if i['source'] == source_filter]
         for fname, finfo in sorted(files):
-            print(f"[{finfo['source']}/{finfo['category']}] {fname}  ({finfo['entry_count']} entries)")
+            display_fn = fname.split(':', 1)[1] if ':' in fname else fname
+            print(f"[{finfo['source']}/{finfo['category']}] {display_fn}  ({finfo['entry_count']} entries)")
         if not files:
             print("(no files)")
 
@@ -354,7 +369,8 @@ def main():
                 continue
             if lang == "en" and l == "zh":
                 continue
-            print(f"[{finfo['source']}] {fname}  ({finfo['entry_count']} entries, cat={finfo['category']})")
+            display_fn = fname.split(':', 1)[1] if ':' in fname else fname
+            print(f"[{finfo['source']}] {display_fn}  ({finfo['entry_count']} entries, cat={finfo['category']})")
 
     else:
         print(f"Unknown command: {cmd}")

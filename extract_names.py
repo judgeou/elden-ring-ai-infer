@@ -9,8 +9,7 @@ import xml.etree.ElementTree as ET
 from collections import defaultdict
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MAIN = os.path.join(BASE_DIR, 'MainGame')
-DLC = os.path.join(BASE_DIR, 'DLC_Shadow of the Erdtree')
+EN_DIR = os.path.join(BASE_DIR, 'GameTextEN')
 
 def parse_xml(filepath):
     """Parse an FMG XML file, return list of (text_id, content) tuples."""
@@ -30,14 +29,14 @@ def parse_xml(filepath):
 def get_name_files():
     """Find all *Name.fmg.xml files (name category only)."""
     files = []
-    for base, source in [(MAIN, 'MainGame'), (DLC, 'DLC')]:
-        if not os.path.isdir(base):
-            continue
-        for fname in sorted(os.listdir(base)):
-            # Only process Name files (skip Caption, Info, Effect, etc.)
-            if fname.endswith('.fmg.xml') and 'Name' in fname and 'Caption' not in fname and 'Info' not in fname:
-                filepath = os.path.join(base, fname)
-                files.append((fname, filepath, source))
+    if not os.path.isdir(EN_DIR):
+        return files
+    for fname in sorted(os.listdir(EN_DIR)):
+        # Only process Name files (skip Caption, Info, Effect, etc.)
+        if fname.endswith('.fmg.xml') and 'Name' in fname and 'Caption' not in fname and 'Info' not in fname:
+            filepath = os.path.join(EN_DIR, fname)
+            source = 'DLC' if ('_dlc01' in fname or '_dlc02' in fname) else 'MainGame'
+            files.append((fname, filepath, source))
     return files
 
 def categorize_file(fname):

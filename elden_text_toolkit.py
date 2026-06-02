@@ -26,9 +26,8 @@ except (AttributeError, OSError):
     pass
 
 BASE = Path(r"C:\Users\judge\projects\elden ring")
-MAIN = BASE / "MainGame"
-DLC = BASE / r"DLC_Shadow of the Erdtree"
-CN = BASE / r"GameTextCN\GR\data\INTERROOT_win64\msg\zhoCN"
+EN_DIR = BASE / "GameTextEN"
+CN_DIR = BASE / "GameTextCN"
 
 # 文件分类
 CATEGORIES = {
@@ -46,9 +45,6 @@ CATEGORIES = {
     "other": [],
 }
 
-SOURCE_NAMES = {str(MAIN): "MainGame", str(DLC): "DLC"}
-
-
 def parse_fmg(filepath):
     """解析 .fmg.xml 文件，返回 {id: text} 字典（过滤 %null%）"""
     tree = ET.parse(filepath)
@@ -64,26 +60,21 @@ def parse_fmg(filepath):
 def get_all_files(lang=None):
     """返回所有 .fmg.xml 文件路径列表，可按语言过滤"""
     files = []
-    if lang is None or lang == "en":
-        for root_dir in [MAIN, DLC]:
-            if root_dir.exists():
-                for f in sorted(root_dir.glob("*.fmg.xml")):
-                    files.append((f, "en"))
-    if lang is None or lang == "zh":
-        if CN.exists():
-            for f in sorted(CN.glob("*.fmg.xml")):
-                files.append((f, "zh"))
+    if (lang is None or lang == "en") and EN_DIR.exists():
+        for f in sorted(EN_DIR.glob("*.fmg.xml")):
+            files.append((f, "en"))
+    if (lang is None or lang == "zh") and CN_DIR.exists():
+        for f in sorted(CN_DIR.glob("*.fmg.xml")):
+            files.append((f, "zh"))
     return files
 
 
 def get_source(filepath, lang):
-    """Determine source (MainGame/DLC) for a file"""
+    """Determine source (MainGame/DLC) from filename suffix"""
     fname = filepath.name if isinstance(filepath, Path) else Path(filepath).name
     if '_dlc01' in fname or '_dlc02' in fname:
         return "DLC"
-    if lang == "zh":
-        return "MainGame"
-    return "DLC" if "DLC" in str(filepath) else "MainGame"
+    return "MainGame"
 
 
 def get_file_summary(filepath, lang="en"):
@@ -112,21 +103,6 @@ def classify_file(filename):
             if kw in base:
                 return cat
     return "other"
-
-
-def get_file_summary(filepath):
-    """获取单个文件的摘要"""
-    entries = parse_fmg(filepath)
-    source = SOURCE_NAMES.get(str(Path(filepath).parent), "Unknown")
-    category = classify_file(filepath.name)
-    return {
-        "path": str(filepath),
-        "name": filepath.name,
-        "source": source,
-        "category": category,
-        "total": len(entries),
-        "entries": entries,
-    }
 
 
 def list_all(lang=None):

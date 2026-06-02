@@ -8,9 +8,8 @@ import os
 import xml.etree.ElementTree as ET
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-CN_DIR = os.path.join(BASE, 'GameTextCN', 'GR', 'data', 'INTERROOT_win64', 'msg', 'zhoCN')
-EN_MAIN = os.path.join(BASE, 'MainGame')
-EN_DLC = os.path.join(BASE, 'DLC_Shadow of the Erdtree')
+CN_DIR = os.path.join(BASE, 'GameTextCN')
+EN_DIR = os.path.join(BASE, 'GameTextEN')
 
 # Mapping from Name prefix to related prefixes for captions/infos
 NAME_TO_RELATED = {
@@ -143,7 +142,7 @@ def generate_entries(name_prefix, source_dirs, cn_lookup, filter_fn=None):
     return entries
 
 def main():
-    source_dirs = [(EN_MAIN, 'MainGame'), (EN_DLC, 'DLC')]
+    source_dirs = [(EN_DIR, '')]
 
     print("Loading Chinese text...")
     cn_lookup = load_all_sources()
