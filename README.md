@@ -69,47 +69,46 @@ python query_elden.py stats                    # 总览统计
 36 篇深度剧情分析，涵盖核心角色、事件和世界观设定：
 
 ### 核心角色
-- `marika-chronicle.md` — 玛莉卡编年史
-- `marika-self-destruction.md` — 玛莉卡的自我毁灭
-- `radagon-analysis.md` — 拉达冈综合分析
-- `night-of-black-knives.md` — 黑刀之夜完整还原
-- `miquella-analysis.md` — 米凯拉分析
-- `melina-analysis.md` — 梅琳娜分析
-- `messmer-analysis.md` — 梅瑟莫分析
-- `ranni-rennala-silence.md` — 菈妮与蕾娜菈的沉默
-- `gloam-eyed-queen.md` — 宵色眼眸女王
-- `godwyn-silence.md` — 葛德文的沉默
+- [玛莉卡编年史](infer/marika-chronicle.md)
+- [玛莉卡的自我毁灭](infer/marika-self-destruction.md)
+- [拉达冈综合分析](infer/radagon-analysis.md)
+- [黑刀之夜完整还原](infer/night-of-black-knives.md)
+- [米凯拉分析](infer/miquella-analysis.md)
+- [梅琳娜分析](infer/melina-analysis.md)
+- [梅瑟莫分析](infer/messmer-analysis.md)
+- [菈妮与蕾娜菈的沉默](infer/ranni-rennala-silence.md)
+- [宵色眼眸女王](infer/gloam-eyed-queen.md)
+- [葛德文的沉默](infer/godwyn-silence.md)
 
 ### 事件与设定
-- `deathroot-ecosystem.md` — 死根生态系统
-- `erdtree-birth-analysis.md` — 黄金树诞生分析
-- `erdtree-parasitism.md` — 黄金树寄生论
-- `divine-towers-analysis.md` — 神授塔分析
-- `roundtable-hold-analysis.md` — 圆桌厅堂分析
-- `age-of-plenty.md` — 丰饶时代为何转瞬即逝
-- `prologue-mystery.md` — 序章谜团
+- [死根生态系统](infer/deathroot-ecosystem.md)
+- [黄金树诞生分析](infer/erdtree-birth-analysis.md)
+- [黄金树寄生论](infer/erdtree-parasitism.md)
+- [神授塔分析](infer/divine-towers-analysis.md)
+- [圆桌厅堂分析](infer/roundtable-hold-analysis.md)
+- [丰饶时代为何转瞬即逝](infer/age-of-plenty.md)
+- [序章谜团](infer/prologue-mystery.md)
 
 ### 理论与设定
-- `body-soul-mind-tripartite.md` — 肉体、灵魂、意识三位一体设定
-- `transformation-conservation.md` — 转化守恒论
-- `larval-tear-rebirth.md` — 泪滴幼体与重生
+- [肉体、灵魂、意识三位一体设定](infer/body-soul-mind-tripartite.md)
+- [转化守恒论](infer/transformation-conservation.md)
+- [泪滴幼体与重生](infer/larval-tear-rebirth.md)
 
 ### NPC 深度解析
-- `d-character-analysis.md` / `d-death-analysis.md` / `d-deathroot-revelation.md` / `d-accursed-analysis.md` — D 的完整分析
-- `rogier-analysis.md` — 罗杰尔分析
-- `sellen-thops-duality.md` — 瑟濂与托普斯
-- `jar-people-analysis.md` — 壶人分析
-- `perfumer-analysis.md` — 调香师分析
-- `graven-school-analysis.md` — 魔法师球（魔块）
-- `mohg-analysis.md` — 蒙格分析
-- `rykard-analysis.md` — 拉卡德分析
-- `omen-deathbed-connection.md` — 恶兆与死眠
+- [D 的完整分析](infer/d-character-analysis.md)（[死亡](infer/d-death-analysis.md) · [死根揭示](infer/d-deathroot-revelation.md) · [受诅咒者](infer/d-accursed-analysis.md)）
+- [罗杰尔分析](infer/rogier-analysis.md)
+- [瑟濂与托普斯](infer/sellen-thops-duality.md)
+- [壶人分析](infer/jar-people-analysis.md)
+- [调香师分析](infer/perfumer-analysis.md)
+- [魔法师球（魔块）](infer/graven-school-analysis.md)
+- [蒙格分析](infer/mohg-analysis.md)
+- [拉卡德分析](infer/rykard-analysis.md)
+- [恶兆与死眠](infer/omen-deathbed-connection.md)
 
 ### 身份推理
-- `player-identity.md` — 玩家身份推理
-- `saint-identity.md` — 圣人身份推理
-- `hooded-statue-identity.md` — 兜帽老者雕像身份
-- `snow-witch-identity.md` — 雪魔女身份
+- [玩家身份推理](infer/player-identity.md)
+- [圣人身份推理](infer/saint-identity.md)
+- [雪魔女身份](infer/snow-witch-identity.md)
 
 ## Methodology
 
