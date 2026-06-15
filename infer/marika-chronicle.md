@@ -132,6 +132,12 @@ DLC黄金树种子护符（id=7140）上刻有双指的设计，是"黄金树之
 
 **玛莉卡需要一个能征服全境的战士。葛孚雷替她实现了这一目标——击败了巨人、风暴王等一切强敌。但当他征服了所有可见的敌人后，他失去了存在的意义（"眼中失去色彩"），玛莉卡便将他放逐。**
 
+葛孚雷的征战并非偶发的军事行动——它是黄金律法系统性扩张的一部分。游戏中一枚特殊的卢恩（`id=2290`）明确揭示了赐福分布的暴力本质：
+
+> "Grace was brought to the very fringes and lowlands of the Lands Between. And with the Golden Order came the weight of its history. A history of conquest and subjugation."
+
+赐福被"带到"（brought to）每一处边缘和低地——不是自然地遍地开花，而是随着军队的征服被强加于被征服者。黄金律法的历史就是"征服与压制的历史"。葛孚雷的每一场战役，都是将"赐福"（以及随之而来的秩序、律法和统治）强行植入此前不属于黄金树管辖的土地。
+
 ### 3.2 对巨人的战争
 
 玛莉卡的口谕（id=100104030）：
@@ -201,6 +207,78 @@ DLC黄金树种子护符（id=7140）上刻有双指的设计，是"黄金树之
 > （"证明恶兆王确实出身黄金一族，确实是罗德尔之王。"）
 
 **值得注意的是：玛莉卡自己的两个儿子（蒙葛特和蒙格）生来即为恶兆——带有角。他们因"不洁"被囚禁于王城下水道，永不见天日。玛莉卡——巫者一族出身的被压迫者——如今成为了压迫自己亲生骨肉的人。这是她人格分裂的第一个重要迹象。**
+
+但蒙葛特并非只是被囚禁的受害者。黑夜骑兵头盔（`id=230000`）揭示了他作为黄金律法执法者的另一面：
+
+> "The Night's Cavalry, who now wander the dim roads of night, were once led by the Fell Omen and were deliverers of death for great warriors, knights, and champions."
+
+恶兆妖鬼——那个被囚于地下的"不洁"之子——同时是黄金律法最致命的执法者。他率领黑夜骑兵充当"战士、骑士和英雄的死神"，猎杀那些被赐福王判定为"叛徒"的人。玛莉卡的被排斥之子，成了玛莉卡秩序的最残暴守护者。**被压迫者穿上压迫者的制服，执行压迫者的审判——这是玛莉卡体系内在矛盾的最极端表达。**
+
+### 3.6 丰饶时代：黄金树的体温
+
+葛孚雷时代不仅是征战的时代，也是黄金树**流淌恩惠**的时代。这个丰饶时代（Age of Plenty / Age of Abundance）是黄金树纪元的童年阶段，详细分析见[[age-of-plenty]]，以下仅勾勒其核心特征及在玛莉卡编年史中的位置。
+
+**（1）树脂：液态的熔炉能量。**
+
+恩惠露滴护符（`id=5020`）：
+
+> "It was once thought that the blessed sap of the Erdtree would drip from its boughs forever—but that age of plenty swiftly came to a close, and with time, the Erdtree became more an object of faith."
+>
+> "据说在过去，恩惠露滴源源不绝──那是转眼即逝的丰饶时代，黄金树因此成为了信仰。"
+
+黄金树的恩惠（`id=1040-42`）记载了玛莉卡在这一时期的亲自参与：
+
+> "It is said that when the Age of the Erdtree began, such blessings were personally bestowed upon their recipients by Queen Marika herself."
+>
+> "据说在黄金树时代之始，玛莉卡女王亲自将这些祝福授予受领者。"
+
+**玛莉卡不仅是战场上的征服者，也是恩惠的直接分发者。** 她站在黄金树与凡人之间——树的树脂通过她之手传递给子民。这种"直接性"是丰饶时代的标志：不需要教会的中介，不需要教义的解释，恩惠是物质的、可感知的、自明的。
+
+**（2）温暖：如太阳一般的树。**
+
+温热石（`id=3310`）：
+
+> "It's said that the Erdtree was once as warm as the gentle sun, and would gradually heal all who bathed in its rays."
+>
+> "据说在过去，黄金树曾经如温暖的太阳一般，沐浴其光芒的人都会逐渐痊愈。"
+
+丰饶时代的黄金树不是后世那个令人仰望的金色圣像——它是温暖、治愈、近在咫尺的。这种温暖也是转瞬即逝的。
+
+**（3）英雄的归宿：被赐福，然后死去。**
+
+黄金卢恩（`id=2914-2918`）：
+
+> "There were once heroes who walked the battlefields, abundantly blessed by the Erdtree itself, who upon earning their honor simply died."
+>
+> "曾有英雄行走于战场，受黄金树自身丰厚的祝福——他们在获得荣誉之后，便安然死去。"
+
+这些英雄"abundantly blessed by the Erdtree itself"——被树自身直接而丰沛地祝福。但在获得荣誉之后，他们"simply died"——简单地死了。不是退休，不是封赏，而是死亡。这与后来命定之死被封印、灵魂归树的"永生"体系形成了尖锐对比。丰饶时代仍然尊重死亡作为生命的自然终点。
+
+赐福王选出的英雄中，失乡骑士奥雷格（`id=201000`）和英格威尔（`id=202000`）——"风暴双翼"——是这一机制的具体案例。奥雷格"被赐福王选出，狩猎了无数叛徒，因此受得赏赐，能以英雄的身份归树"。英格威尔则"拒绝了赐福王的邀请，独自守护无王的城多年，以边境英雄的身份闻名"。一个接受、一个拒绝——但两人最终都"在获得荣誉之后安然死去"。英雄的命运不由选择决定：无论接受或拒绝赐福王的征兆，死亡都是最终归宿。
+
+**但这意味着什么？** 黄金树丰沛祝福的英雄们以死亡为归宿——这暗示了一种可能的生态关系：战争中英雄（和敌人）的生命，在某种意义上可能是黄金树生命力的"养分"。死亡仍然存在、仍在流动，而正是在死亡流动的前提下，树脂才流淌。
+
+**（4）琥珀：凝固中的恩惠。**
+
+琥珀徽章（`id=1000-1022`）：
+
+> "The Erdtree's old sap becomes amber, treasured as the most precious of jewels in the age of Godfrey, the first Elden Lord. A primordial life energy resides inside."
+>
+> "黄金树的古老树脂化为琥珀，在初代艾尔登之王葛孚雷的时代，被视为最珍贵的宝石。其中蕴藏着原始生命能量。"
+
+即使在丰饶时代，树脂已经在凝固为琥珀。琥珀是被封存的、固态的生命能量——它不再流淌。葛孚雷时代的人珍视琥珀，意味着**即使在恩惠最丰沛的时期，凝固的进程已经开始了**。丰饶不是突然终结于一个外部事件，而是树的本性使然：从熔炉的混沌走向黄金律法的秩序，就像液体走向固体。
+
+**（5）"转眼即逝"的深层原因。**
+
+"黄金树恢复"祷告（`id=6424`）给出了最精炼的总结：
+
+> "The Erdtree once flourished with abundance—yet it was only for a fleeting moment. Such is the course of all life."
+>
+> "在过去，黄金树曾经丰饶富足，然而那风光转眼即逝──如同一般生命地短暂。"
+
+"如同一般生命的短暂"——丰饶的消逝不是外部打击的结果，而是生命自身的内在节律。详细因果分析见[[age-of-plenty]]，此处仅点明核心：**丰饶只能存在于黄金律法还不够"纯粹"的早期。一旦律法走向成熟——切断熔炉的根、结束战争、封印影之地、追寻理解——丰饶就不可逆地终结了。**
+
+在玛莉卡的编年史中，丰饶时代的终结标志着她从"盲目信仰"走向"追寻黄金律法深处"的转折（见§6.2）。她不是在丰饶消逝后被动哀悼的那个人——她是那个**主动推动这一转变**的人。放逐葛孚雷、封印影之地、追寻理解——每一步都在加速树脂的凝固。
 
 ---
 
@@ -545,9 +623,18 @@ DLC黄金树种子护符（id=7140）上刻有双指的设计，是"黄金树之
 | 42 | GoodsCaption 7500 | 熔炉百相之尾：黄金树的初始生命力量，熔炉百相之一 |
 | 43 | GoodsCaption 20775 | 大树根树脂：大树根过去与黄金树相连 |
 | 44 | GoodsCaption 1040 | 黄金树恩惠：黄金树时代之始，玛莉卡女王亲自赐予 |
+| 45 | GoodsCaption 5020 | 恩惠露滴护符：丰饶时代转眼即逝 |
+| 46 | GoodsCaption 3310 | 温热石：黄金树曾如温暖的太阳 |
+| 47 | GoodsCaption 2914 | 黄金卢恩[1]：英雄受黄金树自身丰沛祝福后安然死去 |
+| 48 | AccessoryCaption 1000 | 琥珀徽章：古老树脂化为琥珀，蕴藏原始生命能量 |
+| 49 | GoodsCaption 6424 | 黄金树恢复：丰饶转眼即逝，如同生命短暂 |
+| 50 | GoodsCaption 2290 | 特殊卢恩：赐福被带到边缘低地，黄金律法的历史是征服与压制 |
+| 51 | ProtectorCaption 230000 | 黑夜骑兵头盔：由恶兆妖鬼率领，战士与英雄的死神 |
+| 52 | GoodsCaption 201000 | 奥雷格骨灰：被赐福王选出，狩猎叛徒，英雄归树 |
+| 53 | GoodsCaption 202000 | 英格威尔骨灰：拒绝赐福王邀请，独守无王之城 |
 
 ---
 
-*推理日期：2026-05-31*
+*推理日期：2026-05-31*（更新：2026-06-03）
 *基于基础游戏《艾尔登法环》与DLC《黄金树幽影》的英文+简体中文文本证据*
-*关联分析：[[erdtree-birth-analysis]]（黄金树的诞生）、[[jar-people-analysis]]（壶人探析）、[[radagon-analysis]]（拉达冈全析）*
+*关联分析：[[erdtree-birth-analysis]]（黄金树的诞生）、[[jar-people-analysis]]（壶人探析）、[[radagon-analysis]]（拉达冈全析）、[[age-of-plenty]]（丰饶时代）*

@@ -645,7 +645,7 @@
 
 - **Sanguine Noble Nataan（鲜血贵族纳坦）** — DLC中的鲜血贵族入侵者。
 
-- **Demi-Human Queen Marigga（亚人女王玛丽卡）** — DLC中的亚人女王。
+- **Demi-Human Queen Marigga（亚人女王玛莉卡）** — DLC中的亚人女王。
 
 - **Base Serpent Messmer（基底大蛇梅瑟莫）** — 梅瑟莫完全解放蛇之力的形态。
 

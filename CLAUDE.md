@@ -173,22 +173,22 @@ Same commands as above, plus `list` and `categories`. Also supports `--zh` for C
 
 详细分析见 `infer/radagon-analysis.md`。核心结论：
 
-**拉达冈是玛丽卡"分裂出"的忠诚面——那个仍然信仰黄金律法的部分。他的红发是巨人诅咒的标记。**
+**拉达冈是玛莉卡"分裂出"的忠诚面——那个仍然信仰黄金律法的部分。他的红发是巨人诅咒的标记。**
 
 **关键文本证据：**
 - 巨人红发："Every giant is red of hair, and Radagon was said to have despised his own red locks. Perhaps that was a curse of their kind."（巨人红发鞭 `id=20060000`）
 - 不完整性："Thus did the hero aspire to be complete"（拉达冈肖像 `id=3070`）
-- 玛丽卡的蔑视："O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god."（`id=100102010-20`）
+- 玛莉卡的蔑视："O Radagon, leal hound of the Golden Order. Thou'rt yet to become me. Thou'rt yet to become a god."（`id=100102010-20`）
 - 渗透工具：拉达冈命令卡利亚随从戴上面具、缝住嘴巴——"all matters to be kept strictly private"（信任面具 `id=911000`）
 - 抹除过去：将蕾娜菈赠予的月光大剑重铸为黄金律法大剑（`id=3170000`）
-- 同一把锤子：玛丽卡用它砸碎法环，拉达冈试图修复——分裂的终极表达（`id=11150000`）
+- 同一把锤子：玛莉卡用它砸碎法环，拉达冈试图修复——分裂的终极表达（`id=11150000`）
 
 **Scarseal/Soreseal 身魂二元性（最关键的证据）：**
 - 拉达冈的烙印/糜烂烙印：生命力、耐力、力气、灵巧（肉体/身体）
-- 玛丽卡的烙印/糜烂烙印：智力、信仰、感应（精神/灵魂）
+- 玛莉卡的烙印/糜烂烙印：智力、信仰、感应（精神/灵魂）
 - 相同的诅咒文本——"Solemn duty... not unlike a gnawing curse"
 - 合在一起覆盖全8项属性 → "完整的存在"
-- **拉达冈是容器，玛丽卡是内容。拉达冈是身体，玛丽卡是灵魂。**
+- **拉达冈是容器，玛莉卡是内容。拉达冈是身体，玛莉卡是灵魂。**
 
 **渗透卡利亚理论：**
 1. 军事征服利耶尼亚失败（两次战争）
@@ -207,7 +207,7 @@ Same commands as above, plus `list` and `categories`. Also supports `--zh` for C
 `infer/` 目录下包含详细分析：
 - `night-of-black-knives.md` — 黑刀之夜完整还原
 - `radagon-analysis.md` — 拉达冈综合分析
-- `marika-chronicle.md` — 玛丽卡编年史
+- `marika-chronicle.md` — 玛莉卡编年史
 - `d-character-analysis.md` — D的性格与死亡分析
 - `d-deathroot-revelation.md` — 死根揭示
 - `rogier-analysis.md` — 罗杰尔分析
@@ -228,3 +228,6 @@ Same commands as above, plus `list` and `categories`. Also supports `--zh` for C
 - `hooded-statue-identity.md` — 兜帽老者雕像身份推理
 - `roundtable-hold-analysis.md` — 圆桌厅堂综合分析
 - `age-of-plenty.md` — 丰饶时代为何转瞬即逝
+- `body-soul-mind-tripartite.md` — 肉体、灵魂、意识三位一体设定
+- `graven-school-analysis.md` — 魔法师球（魔块）综合分析：起源、痛苦、悲剧与追求
+- `sellen-thops-duality.md` — 瑟濂与托普斯：废石与魔块，学院体系的根本错误，托普斯力场为何能弹开艾尔登流星
